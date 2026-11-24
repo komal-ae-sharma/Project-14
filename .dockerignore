@@ -1,0 +1,7 @@
+.git
+.terraform
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+k8s
+README.md
